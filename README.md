@@ -63,7 +63,7 @@ Implement a solution to prevent duplicate message submissions while maintaining 
 Right now, the chat resets every time the page is refreshed, and users can't communicate with others. Let's make this a real multi-user chat experience!
 
 **Your Mission:**
-Transform this into a persistent chat where multiple browser windows (on localhost) can communicate with each other. Data should reside on the server.
+Transform this into a persistent chat where multiple browser windows (on localhost) can communicate with each other. Data should reside on the server. You dont need to use a database for storing the data. Storing it in memory is just fine.
 
 **Bonus:**
 
